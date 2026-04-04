@@ -1,4 +1,4 @@
-# AWS Local Search Engine Workshop
+# Create your own Search Engine Workshop
 
 Build a local search engine powered by **AWS OpenSearch** and **AWS Bedrock** — with an optional LLM layer that answers questions from your uploaded PDFs.
 
